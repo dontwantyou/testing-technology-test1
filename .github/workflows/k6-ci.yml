@@ -2,7 +2,7 @@ name: Автотесты k6 + Итоговый отчёт
 
 on:
   push:
-    branches: [ "master" ]
+    branches: [ "main" ]
   workflow_dispatch: # Кнопка ручного запуска во вкладке Actions
 
 jobs:
